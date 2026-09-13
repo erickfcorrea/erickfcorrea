@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- Banner Visual de Alto Impacto com Terminal e Nome Integrados Diretamente na Arte -->
+<!-- Banner Visual Animado de Alto Impacto: Mãos Mecha Colidindo e Revelação Holográfica -->
 <a href="https://github.com/erickfcorrea">
-  <img src="banner_final.jpg" alt="Érick Ferreira Corrêa - Terminal Cyber Mecha" width="100%" style="border-radius: 14px; box-shadow: 0 12px 35px rgba(0, 210, 255, 0.25);" />
+  <img src="banner_final.gif" alt="Érick Ferreira Corrêa - Cyber Mecha Clash & Terminal" width="100%" style="border-radius: 14px; box-shadow: 0 12px 35px rgba(0, 210, 255, 0.25);" />
 </a>
 
 <br/><br/>
