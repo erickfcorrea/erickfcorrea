@@ -1,6 +1,6 @@
-<p><img src="assets/capa.webp" alt="Érick Ferreira, desenvolvedor full-stack com foco em front-end" width="100%"></p>
+<p><img src="assets/capa.webp" alt="Érick Ferreira: sites, aplicativos e APIs, do código à publicação" width="100%"></p>
 
-Sou desenvolvedor full-stack com foco em front-end e estudo Engenharia de Software. Moro em Santa Catarina e faço sites, aplicativos e APIs.
+Sou desenvolvedor full-stack e estudo Engenharia de Software. Faço sites, aplicativos e APIs, do código à publicação. Moro em Santa Catarina.
 
 [Portfólio](https://erickdeveloper.vercel.app) · [WhatsApp](https://wa.me/5548984430845) · [E-mail](mailto:ericktubarao2018@gmail.com) · [Instagram](https://instagram.com/erickfcorrea)
 
