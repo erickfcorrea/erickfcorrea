@@ -1,0 +1,1 @@
+Ícones de [Skill Icons](https://github.com/tandpfun/skill-icons) (MIT, © Tandpfun), [Simple Icons](https://simpleicons.org) (CC0) e [Devicon](https://devicon.dev) (MIT, © konpa). As marcas pertencem aos seus donos.
