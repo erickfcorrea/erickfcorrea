@@ -60,12 +60,15 @@
 
 ### ⚡ `root@kali:~/deployments#` — Projetos em Destaque
 
-| Terminal ID | Repositório | Payload & Arquitetura | Link de Acesso |
+| Terminal ID | Projeto | O que é | Link de Acesso |
 | :---: | :--- | :--- | :---: |
-| `0x01` | **ProxWork** | Interface de autenticação e dashboard operacional responsivo | [Acessar Build ↗](https://github.com/erickfcorrea/LoginPage-ProxWork) |
-| `0x02` | **Tradutor Web** | Engine de tradução em tempo real com síntese e reconhecimento de voz | [Acessar Build ↗](https://github.com/erickfcorrea/Tradutor) |
-| `0x03` | **Cronômetro Desktop** | Ferramenta nativa com contagem regressiva, laps e exportação de logs | [Acessar Build ↗](https://github.com/erickfcorrea/Cronometro-java) |
-| `0x04` | **Móveis Tubarão** | Landing page comercial responsiva e performática de alta conversão | [Acessar Build ↗](https://github.com/erickfcorrea/moveistubarao) |
+| `0x01` | **Freeting** | Videochamada no navegador, sem conta e sem limite de tempo | [Site ↗](https://freeting.vercel.app)<br>[Código ↗](https://github.com/erickfcorrea/app-freeting) |
+| `0x02` | **Cifra** | App de finanças com IA própria, que roda dentro do celular | [Site ↗](https://iacifraapp.vercel.app) |
+| `0x03` | **ProxWork** | Encontra prestadores de serviço por perto, com a faixa de preço à vista | [Site ↗](https://proxwork-web.vercel.app) |
+| `0x04` | **Móveis Tubarão** | Site de marcenaria com simulador de cores e editor 3D | [Site ↗](https://moveistubarao.vercel.app)<br>[Código ↗](https://github.com/erickfcorrea/moveistubarao) |
+| `0x05` | **Kraken** | Plugin do Claude Code que junta seis projetos open source | [Código ↗](https://github.com/erickfcorrea/kraken) |
+| `0x06` | **Tradutor Web** | Traduz do português por texto ou voz | [Site ↗](https://erickfcorrea.github.io/Tradutor/)<br>[Código ↗](https://github.com/erickfcorrea/Tradutor) |
+| `0x07` | **Cronômetro Desktop** | Cronômetro com voltas e timer com alarme, em Java Swing | [Código ↗](https://github.com/erickfcorrea/Cronometro-java) |
 
 ---
 
