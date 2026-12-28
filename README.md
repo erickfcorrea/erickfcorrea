@@ -13,7 +13,7 @@ Sou desenvolvedor full-stack e estudo Engenharia de Software. Faço sites, aplic
 | **ProxWork** | Encontra prestadores de serviço por perto, com a faixa de preço à vista<br><sub>React, TypeScript, Fastify e PostgreSQL</sub> | [Site](https://proxwork.vercel.app) |
 | **Móveis Tubarão** | Site de marcenaria com simulador de cores e editor 3D<br><sub>Astro, JavaScript e Three.js</sub> | [Site](https://moveistubarao.vercel.app) · [Código](https://github.com/erickfcorrea/moveistubarao) |
 | **Kraken** | Plugin do Claude Code que junta seis projetos open source<br><sub>Shell, PowerShell e GitHub Actions</sub> | [Código](https://github.com/erickfcorrea/kraken) |
-| **Tradutor** | Traduz do português para seis idiomas, por texto ou voz<br><sub>HTML, CSS e JavaScript</sub> | [Site](https://ericktranslator.vercel.app) · [Código](https://github.com/erickfcorrea/Tradutor) |
+| **Tradutor** | Traduz do português para seis idiomas, por texto ou voz<br><sub>HTML, CSS e JavaScript</sub> | [Site](https://translatego.vercel.app) · [Código](https://github.com/erickfcorrea/Tradutor) |
 | **Cronômetro** | Cronômetro com voltas e timer com alarme<br><sub>Java Swing</sub> | [Código](https://github.com/erickfcorrea/Cronometro-java) |
 
 ## Tecnologias e ferramentas
