@@ -4,6 +4,10 @@ Sou desenvolvedor full-stack e estudo Engenharia de Software. Faço sites, aplic
 
 [Portfólio](https://erickdeveloper.vercel.app) · [WhatsApp](https://wa.me/5548984430845) · [E-mail](mailto:ericktubarao2018@gmail.com) · [Instagram](https://instagram.com/erickfcorrea)
 
+## Experiência
+
+**SoulDevSistemas - Soul Healthcare**<br>Desde julho de 2026
+
 ## Projetos
 
 | Projeto | O que é | Links |
