@@ -6,7 +6,7 @@ Sou desenvolvedor full-stack e estudo Engenharia de Software. Faço sites, aplic
 
 ## Experiência
 
-**SoulDevSistemas - Soul Healthcare**<br>Desde julho de 2026
+**Engenheiro de software júnior**<br>SoulDevSistemas - Soul Healthcare · julho de 2026 até hoje
 
 ## Projetos
 
